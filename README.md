@@ -25,10 +25,10 @@ This project aimed to transform SweetCam into a versatile, multi-protocol honeyp
 3. Improving usability with Docker enhancements, automated configuration and a realistic HTTP interface featuring error simulation and multi-language support. 
 
 **Planned Deliverables**: 
-- A production-ready SweetCam with RTSP/ONVIF support and 5+ device templates. 
-- Optimized Docker deployment (multi-stage builds, Compose profiles). 
-- Enhanced HTTP interface (login flows, error simulation, i18n). 
-- Comprehensive documentation, including setup guides and protocol specifications. 
+1. A production-ready SweetCam with RTSP/ONVIF support and 5+ device templates. 
+2. Optimized Docker deployment (multi-stage builds, Compose profiles). 
+3. Enhanced HTTP interface (login flows, error simulation, i18n). 
+4. Comprehensive documentation, including setup guides and protocol specifications. 
 
 **Impact**: This upgrade will equip researchers and defenders with a powerful tool to study attacker behavior, improve IoT security and contribute to the broader honeypot ecosystem.
 
@@ -191,9 +191,9 @@ First week was spent on reading the codebase, understanding the project, and the
 
 During the project, my main challenges were time management and dealing with imposter syndrome. I often worried about not being able to deliver the project on time or meet the expectations of my mentors and the community. Balancing coding tasks with planning and deadlines was sometimes difficult, especially when unexpected issues arose.
 
-Imposter syndrome made me question my abilities, and at times I felt hesitant to ask questions or share my ideas. However, through consistent effort and regular communication with my mentors, I learned to manage my time more effectively, break tasks into manageable pieces, and trust my skills.
+Imposter syndrome made me question my abilities, and at times I felt hesitant to ask questions or share my ideas. However, through consistent effort and regular communication with my mentors, I learned to manage my time more effectively, break tasks into manageable pieces and trust my skills.
 
-This experience taught me the importance of perseverance, asking for help when needed, and maintaining a growth mindset. By the end of the project, I not only improved technically but also gained confidence in contributing meaningfully to open-source projects and collaborating with a wider community.
+This experience taught me the importance of perseverance and asking for help when needed. By the end of the project, I not only improved technically but also gained confidence in contributing meaningfully to open-source projects and collaborating with a wider community.
 
 ## Acknowledgements
 
