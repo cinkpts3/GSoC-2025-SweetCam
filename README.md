@@ -93,7 +93,6 @@ During the workflow, with the approval of my mentors, some adjustments were made
 - [x] **webservices/README.md**: Directory structure + features
 - [x] **rtspservices/README.md**: Features and functionality
 - [x] **onvifservices/README.md**: Directory structure + features
-- [x] **onvifservices/onvif-test-suite/README.md**: Features + usage
 
 #### Testing
 - [x] **Unit tests**: Testing individual functions and components in isolation
