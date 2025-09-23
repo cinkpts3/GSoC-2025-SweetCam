@@ -2,7 +2,7 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Summer_of_Code_logo_%282021%29.svg/2560px-Google_Summer_of_Code_logo_%282021%29.svg.png" alt="Google Summer of Code Logo" />
 </p>
 
-# GSoC 2025: Extending SweetCam IP Camera Honeypot
+# GSoC 2025: Extending the SweetCam IP Camera Honeypot
 
 ## Personal Information
 
