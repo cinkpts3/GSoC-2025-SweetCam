@@ -32,7 +32,7 @@ This project aimed to transform SweetCam into a versatile, multi-protocol honeyp
 
 **Impact**: This upgrade will equip researchers and defenders with a powerful tool to study attacker behavior, improve IoT security and contribute to the broader honeypot ecosystem.
 
-The work transforms SweetCam from a proof-of-concept into a production-ready honeypot that can simulate multiple IP camera models and capture attacker interactions across different protocols. Itcan be easily deployed by researchers, defenders and educators.
+The work transforms SweetCam from a proof-of-concept into a production-ready honeypot that can simulate multiple IP camera models and capture attacker interactions across different protocols. It can be easily deployed by researchers, defenders and educators.
 
 ## GSoC Contributions
 
