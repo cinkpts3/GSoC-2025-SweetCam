@@ -30,7 +30,7 @@ This project aimed to transform SweetCam into a versatile, multi-protocol honeyp
 3. Enhanced HTTP interface (login flows, error simulation, i18n). 
 4. Comprehensive documentation, including setup guides and protocol specifications. 
 
-**Impact**: This upgrade will equip researchers and defenders with a powerful tool to study attacker behavior, improve IoT security and contribute to the broader honeypot ecosystem.
+**Impact**: This upgrade will equip researchers and defenders with a powerful tool to study attacker behavior, improve IoT security, and contribute to the broader honeypot ecosystem.
 
 The work transforms SweetCam from a proof-of-concept into a production-ready honeypot that can simulate multiple IP camera models and capture attacker interactions across different protocols. Itcan be easily deployed by researchers, defenders and educators.
 
